@@ -1,0 +1,90 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #1b1f24;
+  color: #1b1f24;
+  min-height: 100vh;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.login-card {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 8px;
+  width: 320px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+  margin-top: 0;
+  font-size: 1.5rem;
+}
+
+label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  margin-top: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+input {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #c7cdd4;
+  border-radius: 4px;
+  font-size: 1rem;
+}
+
+input.invalid {
+  border-color: #d0342c;
+}
+
+.error {
+  color: #d0342c;
+  font-size: 0.8rem;
+  min-height: 1.1rem;
+  margin: 0.25rem 0 0;
+}
+
+.status {
+  min-height: 1.2rem;
+  font-size: 0.9rem;
+  margin: 1rem 0 0;
+}
+
+.status.success {
+  color: #1a7f37;
+}
+
+.status.failure {
+  color: #d0342c;
+}
+
+button {
+  margin-top: 1.5rem;
+  width: 100%;
+  padding: 0.7rem;
+  background: #1b1f24;
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-size: 1rem;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #333a42;
+}
+
+.hint {
+  margin-top: 1.5rem;
+  font-size: 0.75rem;
+  color: #6b7280;
+}

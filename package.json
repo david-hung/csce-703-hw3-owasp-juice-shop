@@ -1,0 +1,16 @@
+{
+  "name": "secure-login-form",
+  "version": "1.0.0",
+  "description": "Secure login form demo for CSCE 702 HW 3 (OWASP Juice Shop assignment)",
+  "main": "server/server.js",
+  "scripts": {
+    "start": "node server/server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^2.4.3",
+    "express": "^4.19.2",
+    "express-rate-limit": "^8.5.2",
+    "helmet": "^8.2.0",
+    "sql.js": "^1.11.0"
+  }
+}

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Secure Login Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="login-card">
+    <h1>Login</h1>
+    <form id="login-form" novalidate>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" autocomplete="username" />
+      <p class="error" id="email-error"></p>
+
+      <label for="password">Password</label>
+      <input type="password" id="password" name="password" autocomplete="current-password" />
+      <p class="error" id="password-error"></p>
+
+      <button type="submit">Log in</button>
+      <p class="status" id="form-status" role="status"></p>
+    </form>
+    <p class="hint">Demo account: student@example.com / Passw0rd!</p>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
